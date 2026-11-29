@@ -37,7 +37,7 @@ fVal == 21 || fVal == 23) {
         double arcsinPart = Math.asin((xVal - 5.5) / 17);
         double base = Math.exp(xVal / 2.0) - 1.0;
         
-        double numerator = Math.pow(1 - arcsinPart, 6);
+        double numerator = Math.pow(Math.pow(1 - arcsinPart, 3),2);
         
         double exponent = (Math.sqrt(xVal) / 2.0 * arcsinPart) / 2.0;
         double denominator = Math.pow(base, exponent);
